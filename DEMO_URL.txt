@@ -1,1 +1,1 @@
-https://hermes-price-api.garrulous-cylinder.workers.dev/v1/mprices
+https://hermes-price-api.chlorinated-lodge.workers.dev/v1/mprices
