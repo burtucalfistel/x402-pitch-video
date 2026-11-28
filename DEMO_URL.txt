@@ -1,1 +1,1 @@
-https://hermes-price-api.water-hydrangea.workers.dev/v1/mprices
+https://hermes-price-api.sky-nightshade.workers.dev/v1/mprices
