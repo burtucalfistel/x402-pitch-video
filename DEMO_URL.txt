@@ -1,1 +1,1 @@
-https://hermes-price-api.adventurous-stage.workers.dev/v1/mprices
+https://hermes-price-api.aerial-tangelo.workers.dev/v1/mprices
