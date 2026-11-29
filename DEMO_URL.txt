@@ -1,1 +1,1 @@
-https://hermes-price-api.adventurous-vault.workers.dev/v1/mprices
+https://hermes-price-api.royal-advantage-848.workers.dev/v1/mprices
