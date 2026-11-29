@@ -1,1 +1,1 @@
-https://hermes-price-api.glorious-palladium.workers.dev/v1/mprices
+https://hermes-price-api.pentagonal-gambler.workers.dev/v1/mprices
