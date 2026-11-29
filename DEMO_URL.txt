@@ -1,1 +1,1 @@
-https://hermes-price-api.melted-custard-6ca.workers.dev/v1/mprices
+https://hermes-price-api.tan-airedale.workers.dev/v1/mprices
