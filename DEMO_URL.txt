@@ -1,1 +1,1 @@
-https://hermes-price-api.pumped-package.workers.dev/v1/mprices
+https://hermes-price-api.adventurous-stage.workers.dev/v1/mprices
