@@ -1,1 +1,1 @@
-https://hermes-price-api.scalloped-profit.workers.dev/v1/mprices
+https://hermes-price-api.absorbed-cabbage-b74.workers.dev/v1/mprices
