@@ -1,1 +1,1 @@
-https://hermes-price-api.glowing-brush.workers.dev/v1/mprices
+https://hermes-price-api.shaded-menu.workers.dev/v1/mprices
