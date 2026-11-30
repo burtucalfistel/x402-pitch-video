@@ -1,1 +1,1 @@
-https://hermes-price-api.slimy-meteorology-d77.workers.dev/v1/mprices
+https://hermes-price-api.universal-seismosaurus.workers.dev/v1/mprices
