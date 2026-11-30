@@ -1,1 +1,1 @@
-https://hermes-price-api.nickel-timbale.workers.dev/v1/mprices
+https://hermes-price-api.honey-freezer.workers.dev/v1/mprices
