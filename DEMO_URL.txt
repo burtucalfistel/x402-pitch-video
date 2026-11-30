@@ -1,1 +1,1 @@
-https://hermes-price-api.universal-seismosaurus.workers.dev/v1/mprices
+https://hermes-price-api.sly-afternoon.workers.dev/v1/mprices
