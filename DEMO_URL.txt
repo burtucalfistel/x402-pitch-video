@@ -1,1 +1,1 @@
-https://hermes-price-api.cuddly-pine.workers.dev/v1/mprices
+https://hermes-price-api.same-evening.workers.dev/v1/mprices
