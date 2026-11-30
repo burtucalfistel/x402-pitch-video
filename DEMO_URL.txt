@@ -1,1 +1,1 @@
-https://hermes-price-api.fluoridated-pick.workers.dev/v1/mprices
+https://hermes-price-api.surf-beaufort.workers.dev/v1/mprices
