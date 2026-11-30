@@ -1,1 +1,1 @@
-https://hermes-price-api.long-seeker-b07.workers.dev/v1/mprices
+https://hermes-price-api.southern-beauty-741.workers.dev/v1/mprices
