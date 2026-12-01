@@ -1,1 +1,1 @@
-https://hermes-price-api.ludicrous-cell-8b4.workers.dev/v1/mprices
+https://hermes-price-api.seed-motorcycle.workers.dev/v1/mprices
