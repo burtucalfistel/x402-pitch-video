@@ -1,1 +1,1 @@
-https://hermes-price-api.jungle-session.workers.dev/v1/mprices
+https://hermes-price-api.hilarious-roquefort.workers.dev/v1/mprices
