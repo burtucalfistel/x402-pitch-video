@@ -1,1 +1,1 @@
-https://hermes-price-api.spotted-weaver.workers.dev/v1/mprices
+https://hermes-price-api.cloud-coffee.workers.dev/v1/mprices
