@@ -1,1 +1,1 @@
-https://hermes-price-api.field-buffalo.workers.dev/v1/mprices
+https://hermes-price-api.dolomite-trick.workers.dev/v1/mprices
