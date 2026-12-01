@@ -1,1 +1,1 @@
-https://hermes-price-api.super-license.workers.dev/v1/mprices
+https://hermes-price-api.catnip-iguana.workers.dev/v1/mprices
