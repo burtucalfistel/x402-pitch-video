@@ -1,1 +1,1 @@
-https://hermes-price-api.boiled-jet.workers.dev/v1/mprices
+https://hermes-price-api.difficult-breath.workers.dev/v1/mprices
