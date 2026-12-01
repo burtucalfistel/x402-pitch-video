@@ -1,1 +1,1 @@
-https://hermes-price-api.held-tellurium-283.workers.dev/v1/mprices
+https://hermes-price-api.mewing-repair.workers.dev/v1/mprices
