@@ -1,1 +1,1 @@
-https://hermes-price-api.crawling-timpani.workers.dev/v1/mprices
+https://hermes-price-api.melodious-python.workers.dev/v1/mprices
