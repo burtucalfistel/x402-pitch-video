@@ -1,1 +1,1 @@
-https://hermes-price-api.grave-ambert.workers.dev/v1/mprices
+https://hermes-price-api.juniper-poetry-26f.workers.dev/v1/mprices
