@@ -1,1 +1,1 @@
-https://hermes-price-api.plum-flier.workers.dev/v1/mprices
+https://hermes-price-api.tarry-pantry.workers.dev/v1/mprices
