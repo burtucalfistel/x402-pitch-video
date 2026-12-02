@@ -1,1 +1,1 @@
-https://hermes-price-api.flint-grade.workers.dev/v1/mprices
+https://hermes-price-api.psychedelic-acorn.workers.dev/v1/mprices
