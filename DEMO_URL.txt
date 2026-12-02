@@ -1,1 +1,1 @@
-https://hermes-price-api.veiled-iris.workers.dev/v1/mprices
+https://hermes-price-api.profuse-insect.workers.dev/v1/mprices
