@@ -1,1 +1,1 @@
-https://hermes-price-api.tinted-vertebra.workers.dev/v1/mprices
+https://hermes-price-api.erratic-phrase.workers.dev/v1/mprices
