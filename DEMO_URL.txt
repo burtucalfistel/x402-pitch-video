@@ -1,1 +1,1 @@
-https://hermes-price-api.crocus-patch.workers.dev/v1/mprices
+https://hermes-price-api.plum-flier.workers.dev/v1/mprices
