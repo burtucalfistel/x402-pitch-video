@@ -1,1 +1,1 @@
-https://hermes-price-api.snapdragon-swim.workers.dev/v1/mprices
+https://hermes-price-api.aboard-dessert.workers.dev/v1/mprices
