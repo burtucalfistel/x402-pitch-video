@@ -1,1 +1,1 @@
-https://hermes-price-api.infrequent-expert.workers.dev/v1/mprices
+https://hermes-price-api.paper-clove.workers.dev/v1/mprices
