@@ -1,1 +1,1 @@
-https://hermes-price-api.charming-cub.workers.dev/v1/mprices
+https://hermes-price-api.beaded-research.workers.dev/v1/mprices
