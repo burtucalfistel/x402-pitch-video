@@ -1,1 +1,1 @@
-https://hermes-price-api.quixotic-car.workers.dev/v1/mprices
+https://hermes-price-api.purple-chokeberry.workers.dev/v1/mprices
