@@ -1,1 +1,1 @@
-https://hermes-price-api.gem-fender.workers.dev/v1/mprices
+https://hermes-price-api.garnet-receipt.workers.dev/v1/mprices
