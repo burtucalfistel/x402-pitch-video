@@ -1,1 +1,1 @@
-https://hermes-price-api.quasar-dry.workers.dev/v1/mprices
+https://hermes-price-api.great-tango.workers.dev/v1/mprices
