@@ -1,1 +1,1 @@
-https://hermes-price-api.languid-paint.workers.dev/v1/mprices
+https://hermes-price-api.painted-vanilla.workers.dev/v1/mprices
