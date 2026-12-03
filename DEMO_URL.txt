@@ -1,1 +1,1 @@
-https://hermes-price-api.thinkable-dust.workers.dev/v1/mprices
+https://hermes-price-api.luxuriant-lamp.workers.dev/v1/mprices
