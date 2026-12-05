@@ -1,1 +1,1 @@
-https://hermes-price-api.silken-astronaut.workers.dev/v1/mprices
+https://hermes-price-api.southern-graffiti.workers.dev/v1/mprices
