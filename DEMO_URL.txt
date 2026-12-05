@@ -1,1 +1,1 @@
-https://hermes-price-api.wooded-mountain.workers.dev/v1/mprices
+https://hermes-price-api.maze-polyanthus.workers.dev/v1/mprices
