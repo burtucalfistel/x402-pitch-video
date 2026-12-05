@@ -1,1 +1,1 @@
-https://hermes-price-api.mangrove-island.workers.dev/v1/mprices
+https://hermes-price-api.yellow-flier.workers.dev/v1/mprices
