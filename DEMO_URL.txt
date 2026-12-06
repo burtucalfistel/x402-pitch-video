@@ -1,1 +1,1 @@
-https://hermes-price-api.amused-suit-045.workers.dev/v1/mprices
+https://hermes-price-api.tranquil-calliandra.workers.dev/v1/mprices
