@@ -1,1 +1,1 @@
-https://hermes-price-api.observant-fir.workers.dev/v1/mprices
+https://hermes-price-api.confused-gum.workers.dev/v1/mprices
