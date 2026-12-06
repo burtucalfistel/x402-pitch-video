@@ -1,1 +1,1 @@
-https://hermes-price-api.right-hawthorn.workers.dev/v1/mprices
+https://hermes-price-api.scratched-olivine.workers.dev/v1/mprices
