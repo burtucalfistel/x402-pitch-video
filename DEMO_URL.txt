@@ -1,1 +1,1 @@
-https://hermes-price-api.young-approval.workers.dev/v1/mprices
+https://hermes-price-api.spiced-butternut.workers.dev/v1/mprices
