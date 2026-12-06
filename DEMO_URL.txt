@@ -1,1 +1,1 @@
-https://hermes-price-api.southern-graffiti.workers.dev/v1/mprices
+https://hermes-price-api.omniscient-ruby.workers.dev/v1/mprices
