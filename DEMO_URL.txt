@@ -1,1 +1,1 @@
-https://hermes-price-api.pacific-sapphire-b89.workers.dev/v1/mprices
+https://hermes-price-api.misty-ocarina.workers.dev/v1/mprices
