@@ -1,1 +1,1 @@
-https://hermes-price-api.spiced-tarsal.workers.dev/v1/mprices
+https://hermes-price-api.yellow-fight.workers.dev/v1/mprices
