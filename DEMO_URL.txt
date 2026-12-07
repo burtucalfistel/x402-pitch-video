@@ -1,1 +1,1 @@
-https://hermes-price-api.crocus-graffiti.workers.dev/v1/mprices
+https://hermes-price-api.rust-exoplanet.workers.dev/v1/mprices
