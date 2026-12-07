@@ -1,1 +1,1 @@
-https://hermes-price-api.psychedelic-nose.workers.dev/v1/mprices
+https://hermes-price-api.common-ellipse.workers.dev/v1/mprices
