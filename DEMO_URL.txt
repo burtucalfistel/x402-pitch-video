@@ -1,1 +1,1 @@
-https://hermes-price-api.gaudy-baseball-44a.workers.dev/v1/mprices
+https://hermes-price-api.persistent-impala.workers.dev/v1/mprices
