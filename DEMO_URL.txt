@@ -1,1 +1,1 @@
-https://hermes-price-api.cumbersome-eocursor.workers.dev/v1/mprices
+https://hermes-price-api.whispering-food.workers.dev/v1/mprices
