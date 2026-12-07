@@ -1,1 +1,1 @@
-https://hermes-price-api.florentine-side-b77.workers.dev/v1/mprices
+https://hermes-price-api.cake-peripheral-e5a.workers.dev/v1/mprices
