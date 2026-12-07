@@ -1,1 +1,1 @@
-https://hermes-price-api.positive-wombat.workers.dev/v1/mprices
+https://hermes-price-api.selective-dungeon.workers.dev/v1/mprices
