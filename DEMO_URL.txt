@@ -1,1 +1,1 @@
-https://hermes-price-api.complete-dibble-f6e.workers.dev/v1/mprices
+https://hermes-price-api.shiny-chungkingosaurus-dd9.workers.dev/v1/mprices
