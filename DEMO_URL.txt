@@ -1,1 +1,1 @@
-https://hermes-price-api.valuable-periodical.workers.dev/v1/mprices
+https://hermes-price-api.desert-guitar.workers.dev/v1/mprices
