@@ -1,1 +1,1 @@
-https://hermes-price-api.cautious-shallot.workers.dev/v1/mprices
+https://hermes-price-api.volcano-gateway-24e.workers.dev/v1/mprices
