@@ -1,1 +1,1 @@
-https://hermes-price-api.brassy-stallion.workers.dev/v1/mprices
+https://hermes-price-api.glossy-fog.workers.dev/v1/mprices
