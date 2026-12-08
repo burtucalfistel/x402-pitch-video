@@ -1,1 +1,1 @@
-https://hermes-price-api.quintessential-giraffatitan.workers.dev/v1/mprices
+https://hermes-price-api.unequaled-equinox.workers.dev/v1/mprices
