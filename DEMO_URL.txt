@@ -1,1 +1,1 @@
-https://hermes-price-api.brawny-curve.workers.dev/v1/mprices
+https://hermes-price-api.quirky-find-9c0.workers.dev/v1/mprices
