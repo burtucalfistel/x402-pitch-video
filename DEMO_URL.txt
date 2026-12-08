@@ -1,1 +1,1 @@
-https://hermes-price-api.adaptable-raja.workers.dev/v1/mprices
+https://hermes-price-api.broadleaf-pea-3c5.workers.dev/v1/mprices
