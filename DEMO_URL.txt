@@ -1,1 +1,1 @@
-https://hermes-price-api.cypress-find.workers.dev/v1/mprices
+https://hermes-price-api.quintessential-giraffatitan.workers.dev/v1/mprices
