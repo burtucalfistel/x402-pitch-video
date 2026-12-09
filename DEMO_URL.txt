@@ -1,1 +1,1 @@
-https://hermes-price-api.gainful-nightshade.workers.dev/v1/mprices
+https://hermes-price-api.shadow-punishment.workers.dev/v1/mprices
