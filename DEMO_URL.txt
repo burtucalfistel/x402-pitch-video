@@ -1,1 +1,1 @@
-https://hermes-price-api.past-lumber.workers.dev/v1/mprices
+https://hermes-price-api.flawless-spike.workers.dev/v1/mprices
