@@ -1,1 +1,1 @@
-https://hermes-price-api.efficacious-ogre.workers.dev/v1/mprices
+https://hermes-price-api.quill-garment-1ed.workers.dev/v1/mprices
