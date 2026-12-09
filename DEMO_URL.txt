@@ -1,1 +1,1 @@
-https://hermes-price-api.artistic-twist.workers.dev/v1/mprices
+https://hermes-price-api.efficacious-ogre.workers.dev/v1/mprices
