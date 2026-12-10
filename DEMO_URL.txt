@@ -1,1 +1,1 @@
-https://hermes-price-api.cultivate-condor.workers.dev/v1/mprices
+https://hermes-price-api.stellar-paranthodon.workers.dev/v1/mprices
