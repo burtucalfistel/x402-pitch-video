@@ -1,1 +1,1 @@
-https://hermes-price-api.rhetorical-way-c64.workers.dev/v1/mprices
+https://hermes-price-api.neighborly-filament.workers.dev/v1/mprices
