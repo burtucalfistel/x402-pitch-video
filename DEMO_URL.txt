@@ -1,1 +1,1 @@
-https://hermes-price-api.wind-play.workers.dev/v1/mprices
+https://hermes-price-api.colossal-bowler.workers.dev/v1/mprices
