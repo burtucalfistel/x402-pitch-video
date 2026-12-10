@@ -1,1 +1,1 @@
-https://hermes-price-api.cactus-argument.workers.dev/v1/mprices
+https://hermes-price-api.comet-rest.workers.dev/v1/mprices
