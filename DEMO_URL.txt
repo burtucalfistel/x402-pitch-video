@@ -1,1 +1,1 @@
-https://hermes-price-api.judicious-money.workers.dev/v1/mprices
+https://hermes-price-api.neat-bowler.workers.dev/v1/mprices
