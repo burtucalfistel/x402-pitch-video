@@ -1,1 +1,1 @@
-https://hermes-price-api.comet-rest.workers.dev/v1/mprices
+https://hermes-price-api.brainy-waterfall.workers.dev/v1/mprices
