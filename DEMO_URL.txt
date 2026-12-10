@@ -1,1 +1,1 @@
-https://hermes-price-api.stellar-paranthodon.workers.dev/v1/mprices
+https://hermes-price-api.veiled-antimatter.workers.dev/v1/mprices
