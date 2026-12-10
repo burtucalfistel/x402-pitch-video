@@ -1,1 +1,1 @@
-https://hermes-price-api.neighborly-filament.workers.dev/v1/mprices
+https://hermes-price-api.cyber-walnut.workers.dev/v1/mprices
