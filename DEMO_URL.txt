@@ -1,1 +1,1 @@
-https://hermes-price-api.abrasive-rudbeckia-8b7.workers.dev/v1/mprices
+https://hermes-price-api.judicious-money.workers.dev/v1/mprices
