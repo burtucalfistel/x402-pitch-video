@@ -1,1 +1,1 @@
-https://hermes-price-api.sugary-crabapple.workers.dev/v1/mprices
+https://hermes-price-api.cultivate-condor.workers.dev/v1/mprices
