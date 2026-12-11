@@ -1,1 +1,1 @@
-https://hermes-price-api.therapeutic-gong.workers.dev/v1/mprices
+https://hermes-price-api.night-spleen-8e9.workers.dev/v1/mprices
