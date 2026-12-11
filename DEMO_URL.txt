@@ -1,1 +1,1 @@
-https://hermes-price-api.persistent-spectrum.workers.dev/v1/mprices
+https://hermes-price-api.ajar-gallium-448.workers.dev/v1/mprices
