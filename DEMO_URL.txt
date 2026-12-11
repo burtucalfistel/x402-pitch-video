@@ -1,1 +1,1 @@
-https://hermes-price-api.witty-yacht.workers.dev/v1/mprices
+https://hermes-price-api.workable-degree.workers.dev/v1/mprices
