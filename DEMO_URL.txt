@@ -1,1 +1,1 @@
-https://hermes-price-api.occipital-blarney.workers.dev/v1/mprices
+https://hermes-price-api.humane-plutonium-4d4.workers.dev/v1/mprices
