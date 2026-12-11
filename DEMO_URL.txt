@@ -1,1 +1,1 @@
-https://hermes-price-api.apple-beginner.workers.dev/v1/mprices
+https://hermes-price-api.fragrant-camera.workers.dev/v1/mprices
