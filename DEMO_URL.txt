@@ -1,1 +1,1 @@
-https://hermes-price-api.cake-parrotfish.workers.dev/v1/mprices
+https://hermes-price-api.burly-diabloceratops.workers.dev/v1/mprices
