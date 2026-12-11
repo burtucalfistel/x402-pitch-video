@@ -1,1 +1,1 @@
-https://hermes-price-api.nervous-bittersweet.workers.dev/v1/mprices
+https://hermes-price-api.dent-barnyard.workers.dev/v1/mprices
