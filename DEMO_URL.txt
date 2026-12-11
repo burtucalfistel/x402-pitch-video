@@ -1,1 +1,1 @@
-https://hermes-price-api.shiny-spectrum-c55.workers.dev/v1/mprices
+https://hermes-price-api.apple-beginner.workers.dev/v1/mprices
