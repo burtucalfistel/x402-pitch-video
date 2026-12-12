@@ -1,1 +1,1 @@
-https://hermes-price-api.lyrical-pram.workers.dev/v1/mprices
+https://hermes-price-api.purring-tilapia.workers.dev/v1/mprices
