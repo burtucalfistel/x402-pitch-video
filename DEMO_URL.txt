@@ -1,1 +1,1 @@
-https://hermes-price-api.workable-map-342.workers.dev/v1/mprices
+https://hermes-price-api.flowery-hammer-17b.workers.dev/v1/mprices
