@@ -1,1 +1,1 @@
-https://hermes-price-api.crocus-fabrosaurus.workers.dev/v1/mprices
+https://hermes-price-api.achieved-reaction-d62.workers.dev/v1/mprices
