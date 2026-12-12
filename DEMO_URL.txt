@@ -1,1 +1,1 @@
-https://hermes-price-api.harmonious-conga.workers.dev/v1/mprices
+https://hermes-price-api.abyssinian-hollyhock.workers.dev/v1/mprices
