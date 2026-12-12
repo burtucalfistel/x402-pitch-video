@@ -1,1 +1,1 @@
-https://hermes-price-api.stream-file.workers.dev/v1/mprices
+https://hermes-price-api.dent-soap-ecd.workers.dev/v1/mprices
