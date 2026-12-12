@@ -1,1 +1,1 @@
-https://hermes-price-api.exuberant-surprise-844.workers.dev/v1/mprices
+https://hermes-price-api.dapper-countess.workers.dev/v1/mprices
