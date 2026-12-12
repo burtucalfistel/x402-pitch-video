@@ -1,1 +1,1 @@
-https://hermes-price-api.scented-lamp-d7d.workers.dev/v1/mprices
+https://hermes-price-api.harmonious-conga.workers.dev/v1/mprices
