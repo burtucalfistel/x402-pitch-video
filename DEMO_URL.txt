@@ -1,1 +1,1 @@
-https://hermes-price-api.tasty-bluebell.workers.dev/v1/mprices
+https://hermes-price-api.childish-sign.workers.dev/v1/mprices
