@@ -1,1 +1,1 @@
-https://hermes-price-api.icy-ruby.workers.dev/v1/mprices
+https://hermes-price-api.pleasant-candytuft.workers.dev/v1/mprices
