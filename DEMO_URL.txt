@@ -1,1 +1,1 @@
-https://hermes-price-api.quasar-humor.workers.dev/v1/mprices
+https://hermes-price-api.scratch-gravity.workers.dev/v1/mprices
