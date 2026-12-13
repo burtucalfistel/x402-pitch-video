@@ -1,1 +1,1 @@
-https://hermes-price-api.wise-pyroraptor.workers.dev/v1/mprices
+https://hermes-price-api.burly-seaplane.workers.dev/v1/mprices
