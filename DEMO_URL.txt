@@ -1,1 +1,1 @@
-https://hermes-price-api.strong-echinodon.workers.dev/v1/mprices
+https://hermes-price-api.impartial-ceiling-af7.workers.dev/v1/mprices
