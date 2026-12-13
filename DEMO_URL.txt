@@ -1,1 +1,1 @@
-https://hermes-price-api.opalescent-plume-1ab.workers.dev/v1/mprices
+https://hermes-price-api.enshrined-daemonosaurus.workers.dev/v1/mprices
