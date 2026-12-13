@@ -1,1 +1,1 @@
-https://hermes-price-api.grizzly-legume-64e.workers.dev/v1/mprices
+https://hermes-price-api.oxidized-globeflower.workers.dev/v1/mprices
