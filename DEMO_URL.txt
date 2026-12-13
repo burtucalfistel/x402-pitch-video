@@ -1,1 +1,1 @@
-https://hermes-price-api.pleasant-candytuft.workers.dev/v1/mprices
+https://hermes-price-api.selective-approval.workers.dev/v1/mprices
