@@ -1,1 +1,1 @@
-https://hermes-price-api.bold-spaghetti.workers.dev/v1/mprices
+https://hermes-price-api.dawn-calf.workers.dev/v1/mprices
