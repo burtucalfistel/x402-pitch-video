@@ -1,1 +1,1 @@
-https://hermes-price-api.carnation-soda-a2d.workers.dev/v1/mprices
+https://hermes-price-api.enormous-cave.workers.dev/v1/mprices
