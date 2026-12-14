@@ -1,1 +1,1 @@
-https://hermes-price-api.mutual-beetle.workers.dev/v1/mprices
+https://hermes-price-api.pumped-homburg.workers.dev/v1/mprices
