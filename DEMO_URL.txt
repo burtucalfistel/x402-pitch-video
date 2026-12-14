@@ -1,1 +1,1 @@
-https://hermes-price-api.assorted-cosmos-faf.workers.dev/v1/mprices
+https://hermes-price-api.shining-tuna.workers.dev/v1/mprices
