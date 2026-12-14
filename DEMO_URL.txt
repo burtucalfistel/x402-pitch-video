@@ -1,1 +1,1 @@
-https://hermes-price-api.historical-grey.workers.dev/v1/mprices
+https://hermes-price-api.season-archer.workers.dev/v1/mprices
