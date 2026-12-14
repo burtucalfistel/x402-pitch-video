@@ -1,1 +1,1 @@
-https://hermes-price-api.hickory-mine-2f6.workers.dev/v1/mprices
+https://hermes-price-api.wooded-chili-07a.workers.dev/v1/mprices
