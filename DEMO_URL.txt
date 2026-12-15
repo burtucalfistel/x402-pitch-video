@@ -1,1 +1,1 @@
-https://hermes-price-api.curious-narcissus.workers.dev/v1/mprices
+https://hermes-price-api.magnetic-echium.workers.dev/v1/mprices
