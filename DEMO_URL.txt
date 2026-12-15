@@ -1,1 +1,1 @@
-https://hermes-price-api.excited-nurse-489.workers.dev/v1/mprices
+https://hermes-price-api.opaque-aftermath.workers.dev/v1/mprices
