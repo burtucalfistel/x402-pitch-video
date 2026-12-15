@@ -1,1 +1,1 @@
-https://hermes-price-api.sleepy-raptorex-705.workers.dev/v1/mprices
+https://hermes-price-api.nostalgic-stay-945.workers.dev/v1/mprices
