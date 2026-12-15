@@ -1,1 +1,1 @@
-https://hermes-price-api.candy-target-c45.workers.dev/v1/mprices
+https://hermes-price-api.speckle-origin.workers.dev/v1/mprices
