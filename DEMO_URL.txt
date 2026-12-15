@@ -1,1 +1,1 @@
-https://hermes-price-api.opaque-aftermath.workers.dev/v1/mprices
+https://hermes-price-api.bristle-growth.workers.dev/v1/mprices
