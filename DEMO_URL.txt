@@ -1,1 +1,1 @@
-https://hermes-price-api.northern-moose.workers.dev/v1/mprices
+https://hermes-price-api.branch-thursday-fdd.workers.dev/v1/mprices
