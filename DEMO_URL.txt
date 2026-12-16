@@ -1,1 +1,1 @@
-https://hermes-price-api.psychedelic-ray.workers.dev/v1/mprices
+https://hermes-price-api.maddening-trumpet.workers.dev/v1/mprices
