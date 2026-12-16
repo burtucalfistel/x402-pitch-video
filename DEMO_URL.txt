@@ -1,1 +1,1 @@
-https://hermes-price-api.climbing-microraptor.workers.dev/v1/mprices
+https://hermes-price-api.factual-weight.workers.dev/v1/mprices
