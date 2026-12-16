@@ -1,1 +1,1 @@
-https://hermes-price-api.entertaining-tanker.workers.dev/v1/mprices
+https://hermes-price-api.thin-lace.workers.dev/v1/mprices
