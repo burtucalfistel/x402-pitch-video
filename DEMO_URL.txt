@@ -1,1 +1,1 @@
-https://hermes-price-api.bead-join-359.workers.dev/v1/mprices
+https://hermes-price-api.blushing-frame.workers.dev/v1/mprices
