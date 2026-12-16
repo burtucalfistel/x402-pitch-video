@@ -1,1 +1,1 @@
-https://hermes-price-api.closed-brass.workers.dev/v1/mprices
+https://hermes-price-api.flat-orange.workers.dev/v1/mprices
