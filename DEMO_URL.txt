@@ -1,1 +1,1 @@
-https://hermes-price-api.south-sandpaper.workers.dev/v1/mprices
+https://hermes-price-api.ambitious-parenthesis.workers.dev/v1/mprices
