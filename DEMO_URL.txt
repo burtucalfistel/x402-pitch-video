@@ -1,1 +1,1 @@
-https://hermes-price-api.aback-payment.workers.dev/v1/mprices
+https://hermes-price-api.witty-pineapple.workers.dev/v1/mprices
