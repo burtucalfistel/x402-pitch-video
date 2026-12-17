@@ -1,1 +1,1 @@
-https://hermes-price-api.lydian-exception.workers.dev/v1/mprices
+https://hermes-price-api.sheer-scene.workers.dev/v1/mprices
