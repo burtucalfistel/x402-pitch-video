@@ -1,1 +1,1 @@
-https://hermes-price-api.magnificent-school-93f.workers.dev/v1/mprices
+https://hermes-price-api.childlike-force.workers.dev/v1/mprices
