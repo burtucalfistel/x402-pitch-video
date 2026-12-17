@@ -1,1 +1,1 @@
-https://hermes-price-api.spice-reward.workers.dev/v1/mprices
+https://hermes-price-api.tricky-ogre.workers.dev/v1/mprices
