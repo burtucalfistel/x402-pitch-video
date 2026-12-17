@@ -1,1 +1,1 @@
-https://hermes-price-api.second-hyssop.workers.dev/v1/mprices
+https://hermes-price-api.loud-tax-130.workers.dev/v1/mprices
