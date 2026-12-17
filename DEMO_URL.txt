@@ -1,1 +1,1 @@
-https://hermes-price-api.three-pomelo.workers.dev/v1/mprices
+https://hermes-price-api.laced-gasoline-ad9.workers.dev/v1/mprices
