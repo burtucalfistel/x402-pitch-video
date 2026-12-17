@@ -1,1 +1,1 @@
-https://hermes-price-api.freezing-king.workers.dev/v1/mprices
+https://hermes-price-api.river-afrovenator-5a6.workers.dev/v1/mprices
