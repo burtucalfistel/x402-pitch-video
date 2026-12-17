@@ -1,1 +1,1 @@
-https://hermes-price-api.factual-weight.workers.dev/v1/mprices
+https://hermes-price-api.clumsy-parent.workers.dev/v1/mprices
