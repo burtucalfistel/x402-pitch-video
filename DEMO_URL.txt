@@ -1,1 +1,1 @@
-https://hermes-price-api.rounded-airbus-434.workers.dev/v1/mprices
+https://hermes-price-api.freezing-king.workers.dev/v1/mprices
