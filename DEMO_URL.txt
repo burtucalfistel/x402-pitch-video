@@ -1,1 +1,1 @@
-https://hermes-price-api.wakeful-parrot.workers.dev/v1/mprices
+https://hermes-price-api.highly-minnow.workers.dev/v1/mprices
