@@ -1,1 +1,1 @@
-https://hermes-price-api.regular-stocking-7d0.workers.dev/v1/mprices
+https://hermes-price-api.historical-scorpion.workers.dev/v1/mprices
