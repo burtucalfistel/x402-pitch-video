@@ -1,1 +1,1 @@
-https://hermes-price-api.immense-measure.workers.dev/v1/mprices
+https://hermes-price-api.rogue-wing.workers.dev/v1/mprices
