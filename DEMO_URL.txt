@@ -1,1 +1,1 @@
-https://hermes-price-api.tattered-technician-491.workers.dev/v1/mprices
+https://hermes-price-api.tinted-potassium.workers.dev/v1/mprices
