@@ -1,1 +1,1 @@
-https://hermes-price-api.warm-toothbrush.workers.dev/v1/mprices
+https://hermes-price-api.immense-measure.workers.dev/v1/mprices
