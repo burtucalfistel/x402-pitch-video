@@ -1,1 +1,1 @@
-https://hermes-price-api.tartan-potential.workers.dev/v1/mprices
+https://hermes-price-api.rare-trunk.workers.dev/v1/mprices
