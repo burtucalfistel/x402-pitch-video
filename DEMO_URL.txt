@@ -1,1 +1,1 @@
-https://hermes-price-api.flying-croissant.workers.dev/v1/mprices
+https://hermes-price-api.regular-stocking-7d0.workers.dev/v1/mprices
