@@ -1,1 +1,1 @@
-https://hermes-price-api.inky-boysenberry-cfb.workers.dev/v1/mprices
+https://hermes-price-api.shelled-pin.workers.dev/v1/mprices
