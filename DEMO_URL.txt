@@ -1,1 +1,1 @@
-https://hermes-price-api.heavenly-airship.workers.dev/v1/mprices
+https://hermes-price-api.gigantic-place.workers.dev/v1/mprices
