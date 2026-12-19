@@ -1,1 +1,1 @@
-https://hermes-price-api.valiant-broker-77c.workers.dev/v1/mprices
+https://hermes-price-api.longhaired-cut.workers.dev/v1/mprices
