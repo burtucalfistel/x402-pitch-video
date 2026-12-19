@@ -1,1 +1,1 @@
-https://hermes-price-api.pinto-sage.workers.dev/v1/mprices
+https://hermes-price-api.stone-time.workers.dev/v1/mprices
