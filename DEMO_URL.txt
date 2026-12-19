@@ -1,1 +1,1 @@
-https://hermes-price-api.gigantic-place.workers.dev/v1/mprices
+https://hermes-price-api.experienced-gateway.workers.dev/v1/mprices
