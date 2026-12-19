@@ -1,1 +1,1 @@
-https://hermes-price-api.trapezoidal-mulberry-04a.workers.dev/v1/mprices
+https://hermes-price-api.stellar-explanation-ef7.workers.dev/v1/mprices
