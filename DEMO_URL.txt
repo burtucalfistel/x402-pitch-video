@@ -1,1 +1,1 @@
-https://hermes-price-api.fortune-locust.workers.dev/v1/mprices
+https://hermes-price-api.nostalgic-colossus.workers.dev/v1/mprices
