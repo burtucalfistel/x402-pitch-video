@@ -1,1 +1,1 @@
-https://hermes-price-api.scratched-titanosaurus-abc.workers.dev/v1/mprices
+https://hermes-price-api.marshy-bobolink.workers.dev/v1/mprices
