@@ -1,1 +1,1 @@
-https://hermes-price-api.marshy-bobolink.workers.dev/v1/mprices
+https://hermes-price-api.savory-sled.workers.dev/v1/mprices
