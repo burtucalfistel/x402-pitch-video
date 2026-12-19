@@ -1,1 +1,1 @@
-https://hermes-price-api.carefree-rook.workers.dev/v1/mprices
+https://hermes-price-api.first-office.workers.dev/v1/mprices
