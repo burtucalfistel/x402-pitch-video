@@ -1,1 +1,1 @@
-https://hermes-price-api.glitter-fountain.workers.dev/v1/mprices
+https://hermes-price-api.beneficial-panama.workers.dev/v1/mprices
