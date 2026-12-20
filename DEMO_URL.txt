@@ -1,1 +1,1 @@
-https://hermes-price-api.solar-activity.workers.dev/v1/mprices
+https://hermes-price-api.visual-cilantro.workers.dev/v1/mprices
