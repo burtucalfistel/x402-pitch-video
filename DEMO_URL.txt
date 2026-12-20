@@ -1,1 +1,1 @@
-https://hermes-price-api.darkened-zebra.workers.dev/v1/mprices
+https://hermes-price-api.thunder-belief.workers.dev/v1/mprices
