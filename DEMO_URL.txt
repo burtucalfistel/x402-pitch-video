@@ -1,1 +1,1 @@
-https://hermes-price-api.visual-cilantro.workers.dev/v1/mprices
+https://hermes-price-api.suave-microraptor.workers.dev/v1/mprices
