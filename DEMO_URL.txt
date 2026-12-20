@@ -1,1 +1,1 @@
-https://hermes-price-api.skitter-serpent.workers.dev/v1/mprices
+https://hermes-price-api.wood-crustacean.workers.dev/v1/mprices
