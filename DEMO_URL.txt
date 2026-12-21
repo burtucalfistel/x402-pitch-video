@@ -1,1 +1,1 @@
-https://hermes-price-api.round-knee.workers.dev/v1/mprices
+https://hermes-price-api.creative-kayak.workers.dev/v1/mprices
