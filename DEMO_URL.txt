@@ -1,1 +1,1 @@
-https://hermes-price-api.wobbly-perigee.workers.dev/v1/mprices
+https://hermes-price-api.battle-random.workers.dev/v1/mprices
