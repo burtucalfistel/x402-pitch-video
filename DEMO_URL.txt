@@ -1,1 +1,1 @@
-https://hermes-price-api.battle-random.workers.dev/v1/mprices
+https://hermes-price-api.accessible-stretch-97f.workers.dev/v1/mprices
