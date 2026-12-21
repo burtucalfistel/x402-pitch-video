@@ -1,1 +1,1 @@
-https://hermes-price-api.separate-raja.workers.dev/v1/mprices
+https://hermes-price-api.winter-joggers.workers.dev/v1/mprices
