@@ -1,1 +1,1 @@
-https://hermes-price-api.natural-mayflower.workers.dev/v1/mprices
+https://hermes-price-api.carpal-uncle.workers.dev/v1/mprices
