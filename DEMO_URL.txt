@@ -1,1 +1,1 @@
-https://hermes-price-api.brainy-quit.workers.dev/v1/mprices
+https://hermes-price-api.natural-mayflower.workers.dev/v1/mprices
