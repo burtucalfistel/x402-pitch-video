@@ -1,1 +1,1 @@
-https://hermes-price-api.walnut-peach.workers.dev/v1/mprices
+https://hermes-price-api.auspicious-william.workers.dev/v1/mprices
